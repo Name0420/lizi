@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "粒子控制（最终版本）",
+  "description": ""
+}
